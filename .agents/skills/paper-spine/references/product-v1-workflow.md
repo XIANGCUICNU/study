@@ -5,25 +5,13 @@ as Web. The host's normal tools do the scientific work; P2 public MCP calls
 record task facts. No Runner academic answer or installed legacy MCP connection
 is required for the default host CLI.
 
-## Invocation update preflight
+## Starting from the pinned repository revision
 
-Use the current installed Skill's verified Python to run:
-
-```text
-python scripts/paperspine_update.py --preflight --yes
-```
-
-For a managed suite this chooses the current Windows x64, Linux glibc x86_64,
-macOS Apple Silicon or macOS Intel bundle from the official update channel.
-`--preflight --check-only` checks without installing; `--source <channel.json>`
-and `--control-root <directory>` are explicit local/testing overrides. The
-existing opt-in `--auto` interval mode remains compatible. A saved explicit
-opt-out is respected; an unreachable update source does not stop an already
-working installation. Installation/validation failures are reported rather than
-presented as success. Preserve the task/profile binding; reread the installed
-Skill after an upgrade and use the new verified suite for subsequent launches.
-An already running old Web process must be stopped gracefully at a saved boundary
-and relaunched on the same profile; do not point a second server at live data.
+Use the installed, compatible runtime without checking for or applying an
+update during launch or resume. If the runtime is missing or incompatible,
+report that requirement rather than fetching a replacement. The
+[repository update policy](../../../../docs/paper-writing-skills.md) applies
+independently of the paper workflow.
 
 ## CLI entry and profile selection
 

@@ -1,7 +1,6 @@
 ---
 name: paper-spine
 description: Research, write, review and deliver evidence-bound papers in one task, with user choices, real files, editable outputs and same-task revision.
-# Suite Update Authority; Blocks unsupported readiness claims.
 ---
 
 # PaperSpine Orchestrator
@@ -15,7 +14,6 @@ and small scripts support interaction, persistence, rendering and delivery.
 When configuration is missing, launch the intake UI automatically before inspecting
 materials; do not hand-write configuration or silently choose a paper root.
 For a visible launcher action, use `require_escalated` as required by the host.
-After the update preflight below, launch is the first paper-production action when configuration is missing.
 
 **Product outcome:** an evidence-bound, coherent paper with informative figures,
 applicable venue format and editable sources. Learn from strong same-field and
@@ -42,18 +40,13 @@ visual or submission readiness; assess the actual paper.
 6. Private materials stay local unless explicitly authorized for sharing. Apply
    the saved research mode as described below; public literature reading is normal.
 
-## Update once on invocation, then continue the paper
+## Repository-pinned version
 
-Before starting or resuming paper production, run the installed Skill's
-`scripts/paperspine_update.py --preflight --yes` with its verified Python.
-This checks the official channel on every invocation: if current, continue;
-if newer, transactionally update the Skill, Web/runtime and updater together.
-Honor an explicit auto-update opt-out. An offline check may continue with the
-existing installation and a clear notice; a failed install must retain the old
-installation and report the actual error. Never repeatedly reinstall to repair
-paper state. After a successful update, reread this installed SKILL and the
-current public tool schemas, preserving the same task, profile and user files.
-See [product-v1-workflow.md](references/product-v1-workflow.md) for entry details.
+Use the reviewed Skill revision in this repository and a compatible runtime
+already installed separately. Do not run update checks, downloads or installs as
+part of starting, resuming or troubleshooting a paper. If the runtime is
+missing or incompatible, report the concrete requirement. Upgrade only as a
+separate maintainer task; see [the repository update policy](../../../docs/paper-writing-skills.md).
 
 ## Start, configure and continue the current paper
 

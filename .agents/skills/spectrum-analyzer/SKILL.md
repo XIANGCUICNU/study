@@ -1,9 +1,13 @@
 ---
 name: "spectrum-analyzer"
-description: "AI智能识谱工具（通用版，v3.0.0）：支持所有谱图类型的自动识别和GUI自动化分析。1D NMR (1H/13C/19F/31P)、2D NMR (COSY/HSQC/HMBC/NOESY/ROESY/TOCSY)、质谱 (MS/HRMS)、红外 (IR)、紫外 (UV-Vis)、圆二色谱 (CD)、X射线晶体学 (CIF)、色谱 (HPLC/GC)。Agent必须使用analyze_spectrum()函数自动识别类型，不要让用户指定。核心入口文件：spectrum_analyzer.py。Invoke when user provides any spectral data files and asks for structure determination or compound characterization."
+description: "用 NMR、MS/HRMS、CIF 等多谱证据做化合物表征和结构推断；按实际可用性选文本解析或 Windows 仪器软件。吸收/发射积分、PLQY 和上转换量子产率交给 spectroscopy-analysis。"
 ---
 
-# 🚀 第零步：直接复制下面的代码用！
+# 使用范围
+
+本入口用于化合物表征与联合结构推断，不用于光物理发射定量。先检查输入和软件是否可用；Mnova 等 GUI 仅在 Windows 软件和实际文件都可用时使用，不把缺失的 GUI 分析或结构证据写成已完成。
+
+# 快速入口
 
 **【最重要！】不要自己写代码解析任何谱图！直接调用这个函数！**
 
