@@ -31,7 +31,7 @@ description: "独立精读科研论文及补充信息，依照原文顺序梳理
 
 ### A.1 化学结构识别与样品核查
 
-当论文的研究对象包含结构图、合成路线或分子系列时，在解释分子设计之前调用可用的 `chemical-structure-reading` skill；按其适用范围与工具约束工作。两者已安装时使用该 skill；如只有仓库文件且可读取，参考同仓库 `skills/chemical-structure-reading/SKILL.md` 和 `references/paper-crosscheck.md`；如均不可访问，按以下最小流程执行并说明未调用外部 skill。没有结构图或研究不涉及具体化学结构时，按论文实际内容处理，不强制生成结构表。
+当论文的研究对象包含结构图、合成路线或分子系列时，在解释分子设计之前调用可用的 `chemical-structure-reading` skill；按其适用范围与工具约束工作。两者已安装时使用该 skill；如只有仓库文件且可读取，参考同仓库 [结构识别入口](../chemical-structure-reading/SKILL.md)和[结构复核说明](../chemical-structure-reading/references/paper-crosscheck.md)；如均不可访问，按以下最小流程执行并说明未调用外部 skill。没有结构图或研究不涉及具体化学结构时，按论文实际内容处理，不强制生成结构表。
 
 - 亲自查看正文及已提供 SI 的原图和图注，建立化合物编号、结构图、合成路线、实验/计算样品之间的对应关系；注明 Fig./Scheme/页码，区分原料、中间体、最终产物及参比。
 - 逐项识别骨架、关键杂原子、键级、取代基位置、连接方式、配位中心及图中指定的立体化学；系列分子用紧凑表比较真实差异。多中心、重复模块或卤素需要逐一核查，元素数一致不能代替逐键核对。

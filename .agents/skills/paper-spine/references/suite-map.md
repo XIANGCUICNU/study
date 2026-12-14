@@ -31,7 +31,7 @@ compatibility contracts, described in `orchestrator-branch-map.md`.
 | `references/latex.md` | apply the applicable format, compile/export and inspect actual pages for review; regenerate affected outputs after revisions |
 | `references/translate.md` | produce complete translation_zh/ with row-by-row translation |
 | `references/audit.md` | recheck actual evidence, citations, reader-facing manuscript, rendering and requested delivery; preserve valid prior checks and report submission limitations separately |
-| `references/update.md` | manual update commands plus opt-in, throttled launch-time automatic updates across four hosts |
+| `references/update.md` | repository-pinned version and separate maintainer update workflow |
 | `references/publication-cycle.md` | shared authority and routing for submission, revision, and transfer |
 | `references/publication-cycle-interface.md` | versioned JSON invocation/result contract for main-flow, host, and cross-Agent callers |
 | `references/publication-target-profile.md` | official venue rules, nine-area hard-rule coverage, five-part narrative preferences, and package requirements |

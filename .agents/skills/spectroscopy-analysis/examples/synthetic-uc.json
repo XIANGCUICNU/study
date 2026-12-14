@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "measurement": "tta_uc",
+  "signal_basis": "response_corrected_photon_density_per_nm",
+  "excitation_nm": 780,
+  "conditions": "Synthetic test only; no experimental or material claim",
+  "reference_plqy_fraction": 0.8,
+  "matched_collection_geometry_and_scale": true,
+  "excitation_leakage_excluded": true,
+  "refractive_index_correction": "same_medium",
+  "sample_excitation_irradiance_mw_cm2": 25,
+  "report_uc_convention": "50_percent_limit",
+  "sample": {
+    "file": "synthetic-sample.csv",
+    "absorbance_at_excitation": 0.3,
+    "incident_photon_exposure_relative": 1,
+    "refractive_index": 1.496,
+    "integration_nm": [500, 540],
+    "baseline": {"method": "constant_from_window", "window_nm": [480, 490]}
+  },
+  "reference": {
+    "file": "synthetic-reference.csv",
+    "absorbance_at_excitation": 0.3,
+    "incident_photon_exposure_relative": 1,
+    "refractive_index": 1.496,
+    "integration_nm": [500, 540],
+    "baseline": {"method": "constant_from_window", "window_nm": [480, 490]}
+  }
+}

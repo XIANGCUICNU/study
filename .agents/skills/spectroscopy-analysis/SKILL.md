@@ -5,7 +5,11 @@ description: "处理吸收、发射、拉曼、红外等光谱的 CSV、TXT 和 
 
 # 光谱数据分析
 
-目标是提供可复现且具有物理依据的结果。按需要调用 exploratory-data-analysis、statistical-analysis 和 research-plotting。
+用于光物理数据分析。NMR/MS/CIF 等用于化合物表征或结构推断时用 `spectrum-analyzer`；按需调用 exploratory-data-analysis、statistical-analysis 和 research-plotting。
+
+## 相对 PLQY／TTA‑UC
+
+有经过响应校正的发射谱和参比条件时，用 [相对量子产率脚本](scripts/emission_yield.py)；读[输入约定与公式](references/relative-yield.md)，从[合成样例配置](examples/synthetic-uc.json)起步。未确认的参比、吸光度、泄漏或计算口径不可猜测。该工具不代替 TA／寿命拟合，也不自动从光谱得出机理。
 
 ## 1. 明确测量与输入
 

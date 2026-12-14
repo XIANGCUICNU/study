@@ -6,7 +6,7 @@
 
 让支持读取仓库文件的 AI 助手执行：
 
-> 请先读取 skills/lieflat-less-ai-tone/SKILL.md，再按其中规则处理以下文字：……
+> 请先读取 .agents/skills/lieflat-less-ai-tone/SKILL.md，再按其中规则处理以下文字：……
 
 本目录存放技能文件；仅提交到 GitHub 不会自动启用当前 ChatGPT 对话中的技能。使用时需让助手读取该文件，或按所用工具的技能目录要求安装。
 
